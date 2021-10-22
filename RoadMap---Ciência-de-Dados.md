@@ -1,9 +1,9 @@
 # Probabilidade
-* Conceitos Básicos
+> * Conceitos Básicos
 * Probabilidade condicional e independência de eventos
 * Variáveis Aleatórias
 * Vetores aleatórios
-* Principais Distrubuições
+* Principais Distribuições
 * Distribuições Discretas
 * Distribuições Contínuas
 * Análise Exploratória
